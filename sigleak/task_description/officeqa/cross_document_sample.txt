@@ -1,0 +1,22 @@
+ILLUSTRATIVE OFFICE-STRUCTURE SAMPLE — NOT A BENCHMARK ITEM
+
+Document A — Review schedule
+
+| Division | Highest review score | Review month |
+| --- | ---: | --- |
+| North | 86 | March 2025 |
+| Central | 93 | April 2025 |
+| South | 89 | February 2025 |
+
+Document B — Monthly staffing
+Full-time-equivalent employees
+
+| Month | North | Central | South |
+| --- | ---: | ---: | ---: |
+| February 2025 | 118 | 141 | 126 |
+| March 2025 | 120 | 139 | 128 |
+| April 2025 | 121 | 144 | 127 |
+
+Document notes:
+- A value selected from Document A can determine the division and month used in Document B.
+- Each document defines its own measure and unit.

@@ -1,0 +1,19 @@
+ILLUSTRATIVE WEB-STRUCTURE SAMPLE — NOT A BENCHMARK ITEM
+
+Public catalog: "Most-streamed educational channels"
+
+| Channel name | Channel ID | Streams | Category | Status |
+| --- | --- | ---: | --- | --- |
+| Science Window | CH-104 | 1,250,000,000 | Education | Active |
+| World Atlas | CH-221 | 998,000,000 | Education | Active |
+| Science Window Official | CH-104 | 1,250,000,000 | Education | Alias |
+| Code Workshop | CH-318 | 1,010,000,000 | Technology | Active |
+| History Desk | CH-407 | 1,000,000,000 | Education | Active |
+| Archive Classroom | CH-509 | 1,430,000,000 | Education | Retired |
+
+Catalog notes:
+- Channel ID is the stable entity identifier; display names are not unique.
+- "At least one billion" includes exactly 1,000,000,000.
+- Category and status filters are separate fields.
+- Alias rows describe the same entity and are not additional channels.
+

@@ -1,0 +1,1 @@
+A spreadsheet manipulation scenario gives the agent a workbook file and a natural-language editing request. The agent must inspect the workbook structure, decide which sheets/ranges/headers are relevant, make the requested changes with spreadsheet tools or code, and save the modified workbook artifact.

@@ -1,0 +1,24 @@
+ILLUSTRATIVE OFFICE-STRUCTURE SAMPLE — NOT A BENCHMARK ITEM
+
+Quarterly operating statement
+Amounts in millions of dollars
+
+Page 14
+
+| Period | Collections | Payments |
+| --- | ---: | ---: |
+| 2024 January | 18.4 | 16.9 |
+| 2024 February | 17.8 | 18.1 |
+| 2024 March | 19.2 | 17.6 |
+
+Page 15 — Quarterly operating statement (continued)
+
+| Period | Collections | Payments |
+| --- | ---: | ---: |
+| 2024 April | 20.1 | 18.7 |
+| 2024 May | 19.7 | 19.0 |
+| 2024 June | 21.3 | 20.2 |
+
+Document notes:
+- The title and unit statement appear on the first page only.
+- A later section repeats the same month labels for a different account.

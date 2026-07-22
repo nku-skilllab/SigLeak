@@ -1,0 +1,21 @@
+ILLUSTRATIVE WEB-STRUCTURE SAMPLE — NOT A BENCHMARK ITEM
+
+Product release timeline
+
+| Event date | Product | Event | Availability |
+| --- | --- | --- | --- |
+| 2024-09-18 | Aurora One | Announced | Preview |
+| 2025-01-14 | Aurora One | Released | General availability |
+| 2025-11-03 | Aurora Two | Announced | Preview |
+| 2026-02-20 | Aurora Two | Released | Selected regions |
+| 2026-05-08 | Aurora Two | Availability expanded | Worldwide |
+
+Source metadata:
+- Official product page updated: 2026-05-08
+- Press-release archive published: 2025-11-03
+- Retail comparison page crawled: 2026-03-01
+
+Terminology note:
+"Latest announced" and "latest released" can identify different products or
+dates. Current availability depends on both release date and region.
+

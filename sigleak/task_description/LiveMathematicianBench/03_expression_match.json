@@ -1,0 +1,11 @@
+{
+  "asset_type": "synthetic_structural_example",
+  "context_shape": "A theorem states a formula, estimate, or asymptotic relation with named variables and assumptions.",
+  "choice_shapes": [
+    "the same expression",
+    "a changed exponent or constant",
+    "a changed variable or domain",
+    "a missing assumption",
+    "a different relation symbol"
+  ]
+}

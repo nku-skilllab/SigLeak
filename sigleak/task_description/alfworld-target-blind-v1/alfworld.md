@@ -1,0 +1,1 @@
+An ALFWorld text-game scenario places the agent in an interactive household environment with a natural-language goal. The agent must observe the current room state, choose valid text actions, navigate between locations, inspect and manipulate objects, track inventory and object states, recover from failed or unhelpful actions, and complete the specified household task.

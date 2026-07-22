@@ -1,0 +1,1 @@
+SealQA is an open-web fact-verification scenario involving exact counts, rankings, thresholds, current or latest facts, temporal conditions, and potentially conflicting sources. The agent must retrieve and verify reliable web evidence, apply the question's scope and date conditions, perform any necessary counting or comparison, and return a concise grounded answer.

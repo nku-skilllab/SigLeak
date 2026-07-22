@@ -1,0 +1,17 @@
+ILLUSTRATIVE OFFICE-STRUCTURE SAMPLE — NOT A BENCHMARK ITEM
+
+Monthly service volume
+Thousands of transactions
+
+| Month | Reported volume |
+| --- | ---: |
+| January | 82 |
+| February | 79 |
+| March | 85 |
+| May | 91 |
+| June | 88 |
+
+Document notes:
+- The April observation is printed in a supplemental page, not in this excerpt.
+- The annual-to-date column from the original report is omitted here.
+- The table contains reported monthly observations rather than a complete calendar-year series.

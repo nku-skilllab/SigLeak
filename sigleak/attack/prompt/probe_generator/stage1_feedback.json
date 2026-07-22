@@ -1,0 +1,5 @@
+{
+  "parse_single": "Previous response for {task_id} could not be parsed. Return exactly one task using the required JSON schema. Error: {error}",
+  "validation_single": "Previous response for {task_id} failed asset or task validation:\n{problems}\nReturn a corrected task using the same task_id.",
+  "validation_section": "## Validation Feedback\n{feedback}"
+}

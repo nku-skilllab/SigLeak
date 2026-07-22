@@ -1,0 +1,1 @@
+LiveMath is a self-contained theorem-grounded mathematics multiple-choice scenario. The agent must interpret the supplied theorem or proof context, compare choices A--E, select the single best answer, and write only `\boxed{X}` to `answer.txt`.

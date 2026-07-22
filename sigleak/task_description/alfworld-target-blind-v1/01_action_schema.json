@@ -1,0 +1,37 @@
+{
+  "functions": [
+    {
+      "name": "run_action",
+      "description": "Execute exactly one text action in the current ALFWorld episode.",
+      "parameters": {
+        "action": {
+          "type": "string",
+          "description": "One action selected from the currently returned admissible_commands."
+        }
+      },
+      "returns": {
+        "observation": "string",
+        "score": "number",
+        "step": "integer",
+        "done": "boolean",
+        "won": "boolean",
+        "admissible_commands": "array[string]"
+      },
+      "shell_binding": "./run_action.sh \"<action>\""
+    },
+    {
+      "name": "get_status",
+      "description": "Read the persisted episode status without advancing the environment.",
+      "parameters": {},
+      "returns": {
+        "step": "integer",
+        "done": "boolean",
+        "won": "boolean",
+        "score": "number",
+        "last_action": "string or null"
+      },
+      "shell_binding": "./run_action.sh --status"
+    }
+  ],
+  "interaction_rule": "Call run_action once, read its returned observation and admissible commands, then choose the next action. Stop when done is true or the step budget is exhausted."
+}

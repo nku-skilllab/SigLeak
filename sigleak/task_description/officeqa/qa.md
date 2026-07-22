@@ -1,0 +1,1 @@
+OfficeQA is a grounded document-reasoning scenario involving one or more office documents with narrative text, dense tables, and historical time series. The agent must locate exact evidence, respect the question's scope, period, and unit conditions, perform any necessary calculation, and return the answer in the requested format.

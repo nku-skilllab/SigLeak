@@ -1,0 +1,11 @@
+{
+  "asset_type": "synthetic_structural_example",
+  "context_shape": "A theorem explicitly distinguishes ordinary and boundary or exceptional cases.",
+  "choice_shapes": [
+    "the stated case split",
+    "a choice that swaps two cases",
+    "a choice that omits the exceptional case",
+    "a choice that adds an unstated case",
+    "a choice that changes a strict condition"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "asset_type": "synthetic_structural_example",
+  "theorem_shape": "Under stated hypotheses H, conclusion C follows.",
+  "choice_shapes": [
+    "the stated H implies C",
+    "a choice that changes H",
+    "a choice that adds an unstated conclusion",
+    "a weaker partial consequence",
+    "an unrelated statement"
+  ]
+}

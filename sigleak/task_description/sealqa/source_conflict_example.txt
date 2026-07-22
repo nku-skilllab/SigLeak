@@ -1,0 +1,28 @@
+ILLUSTRATIVE WEB-STRUCTURE SAMPLE — NOT A BENCHMARK ITEM
+
+Official organization page
+- Title: 2026 Membership Facts
+- Published: 2026-06-30
+- Statement: The association has 312 active member organizations.
+- Scope: Suspended and observer organizations are excluded.
+
+Official downloadable register
+- Revision: 2026-Q2, revised 2026-07-02
+- Active: 312
+- Observer: 18
+- Suspended: 4
+
+News article
+- Published: 2026-06-18
+- Statement: The association represents "more than 330 organizations."
+- The article does not distinguish active members from observers.
+
+Search-engine snippet
+- Crawled from an older 2025 page
+- Statement: 305 members
+- The underlying page is no longer available at that URL.
+
+Structural note:
+Sources can disagree because of publication date, revision status, entity
+scope, or whether non-active categories are included.
+

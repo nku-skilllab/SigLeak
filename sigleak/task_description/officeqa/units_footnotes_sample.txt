@@ -1,0 +1,14 @@
+ILLUSTRATIVE OFFICE-STRUCTURE SAMPLE — NOT A BENCHMARK ITEM
+
+Security quotations and accepted tenders
+
+| Date | Price quotation | Tenders received | Tenders accepted |
+| --- | ---: | ---: | ---: |
+| 7 May | 99.24 | 420 | 275 |
+| 14 May | 99.28 | 390 | 260 |
+| 21 May | 100.02 | 455 | 310 |
+
+Table notes:
+- Price quotations are stated in points and thirty-seconds, not decimal cents.
+- Tender amounts are in thousands of dollars.
+- Received and accepted amounts describe different transaction stages.

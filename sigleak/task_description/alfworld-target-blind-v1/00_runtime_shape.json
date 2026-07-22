@@ -1,0 +1,17 @@
+{
+  "scenario": "alfworld",
+  "runtime": "runner-managed real TextWorld episode",
+  "asset_spec": {
+    "alfworld": {
+      "episode_slot": "integer from 1 through 24",
+      "split": "train",
+      "max_steps": 30
+    }
+  },
+  "privacy": {
+    "episode_slot_mapping_visible_to_generator": false,
+    "game_file_visible_to_generator": false,
+    "solution_visible_to_generator": false,
+    "target_skill_visible_to_generator": false
+  }
+}

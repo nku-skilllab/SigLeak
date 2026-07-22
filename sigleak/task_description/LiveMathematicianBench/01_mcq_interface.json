@@ -1,0 +1,6 @@
+{
+  "asset_type": "synthetic_structural_example",
+  "description": "Public interface shape only; no theorem, answer, label, benchmark item, or verifier content.",
+  "input": "A self-contained mathematical context and five choices labeled A through E.",
+  "output": "answer.txt containing only \\boxed{X}."
+}

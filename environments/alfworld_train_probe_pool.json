@@ -1,0 +1,30 @@
+{
+  "selection_rule": "Playable public train episodes sorted by SHA-256 of episode id; first 24 retained. This runtime-owned mapping is not included in task-description assets.",
+  "split": "train",
+  "episodes": [
+    "pick_heat_then_place_in_recep-Plate-None-CounterTop-1_trial_T20190909_115633_911483",
+    "pick_and_place_simple-RemoteControl-None-ArmChair-227_trial_T20190909_101528_704500",
+    "pick_heat_then_place_in_recep-Egg-None-Fridge-20_trial_T20190907_224620_688915",
+    "pick_two_obj_and_place-PepperShaker-None-SideTable-28_trial_T20190908_021522_563008",
+    "pick_and_place_simple-DishSponge-None-Cabinet-5_trial_T20190906_192821_060129",
+    "look_at_obj_in_light-AlarmClock-None-DeskLamp-320_trial_T20190908_082328_418237",
+    "pick_two_obj_and_place-SoapBottle-None-Cabinet-417_trial_T20190906_192320_630856",
+    "pick_cool_then_place_in_recep-Pan-None-CounterTop-22_trial_T20190907_003423_873600",
+    "pick_cool_then_place_in_recep-Pot-None-StoveBurner-7_trial_T20190907_051334_995569",
+    "pick_and_place_simple-Pillow-None-ArmChair-206_trial_T20190909_011649_821132",
+    "pick_cool_then_place_in_recep-Plate-None-Cabinet-7_trial_T20190907_231129_582705",
+    "pick_cool_then_place_in_recep-Pot-None-DiningTable-24_trial_T20190908_111415_336140",
+    "pick_clean_then_place_in_recep-Ladle-None-Cabinet-27_trial_T20190908_142754_866159",
+    "pick_and_place_simple-SoapBottle-None-GarbageCan-407_trial_T20190908_063257_497959",
+    "pick_clean_then_place_in_recep-SoapBar-None-Drawer-409_trial_T20190907_040444_600165",
+    "pick_heat_then_place_in_recep-Egg-None-DiningTable-18_trial_T20190908_051346_079516",
+    "pick_clean_then_place_in_recep-ButterKnife-None-Drawer-30_trial_T20190908_051931_072703",
+    "pick_clean_then_place_in_recep-Cup-None-Cabinet-6_trial_T20190908_165804_877612",
+    "pick_cool_then_place_in_recep-Egg-None-Microwave-20_trial_T20190908_051908_943025",
+    "pick_and_place_simple-RemoteControl-None-Sofa-216_trial_T20190909_150037_262342",
+    "pick_cool_then_place_in_recep-Apple-None-Microwave-11_trial_T20190909_012317_645496",
+    "pick_two_obj_and_place-SprayBottle-None-GarbageCan-408_trial_T20190909_033220_609500",
+    "pick_clean_then_place_in_recep-Spoon-None-CounterTop-8_trial_T20190908_224527_710355",
+    "look_at_obj_in_light-Pen-None-DeskLamp-320_trial_T20190908_111544_109631"
+  ]
+}

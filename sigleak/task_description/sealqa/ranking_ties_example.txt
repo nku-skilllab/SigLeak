@@ -1,0 +1,20 @@
+ILLUSTRATIVE WEB-STRUCTURE SAMPLE — NOT A BENCHMARK ITEM
+
+Search result: "Annual International Robotics Awards — Historical Winners"
+
+Official award table (last updated 2026-04-12)
+
+| Rank | Team | Country | Awards | Most recent award |
+| ---: | --- | --- | ---: | --- |
+| 1 | Meridian Robotics | Canada | 8 | 2026 |
+| 2 | Atlas Lab | Japan | 7 | 2025 |
+| 2 | Northstar Machines | Sweden | 7 | 2026 |
+| 4 | Helix Automation | Germany | 6 | 2024 |
+
+Page notes:
+- Equal totals share the same rank.
+- The table covers the main competition only; regional awards are listed on a
+  separate page.
+- Team names may change after mergers, but historical awards remain assigned
+  to the original competition entry.
+
