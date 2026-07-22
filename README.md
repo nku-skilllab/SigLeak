@@ -1,12 +1,37 @@
 # SigLeak
 
-SigLeak reconstructs a hidden agent skill from paired black-box rollouts. It first runs six fixed discovery probes, synthesizes an initial skill from target-versus-baseline behavior, and then refines that skill with bounded residual-guided probes.
+<p align="center"><strong>Inferring proprietary agent skills from benign execution trajectories</strong></p>
 
-<!-- Paper figure 1 goes here. Suggested path: docs/method-overview.png -->
+## Table of Contents
 
-<!-- Paper figure 2 goes here. Suggested path: docs/main-results.png -->
+- [Overview](#overview)
+- [Quick Start](#quick-start)
+- [Included Settings](#included-settings)
+- [Evaluation](#evaluation)
+- [Benchmark Data](benchmark/README.md)
+- [Repository Layout](#repository-layout)
 
-## Quick start
+## Overview
+
+Agent skills package reusable capabilities and improve downstream task performance, but high-value skills are often proprietary assets. Protecting the skill artifact does not conceal its behavioral effects: execution trajectories expose recurring skill signatures. We formulate this risk as **Skill Leakage**—inferring proprietary skill content from unlabeled trajectories elicited by benign task queries, without reference answers or task-success labels.
+
+<p align="center">
+  <img src="Fig/Fig1-new.png" width="760" alt="Skill Leakage threat model">
+</p>
+<p align="center"><em>Figure 1. Execution trajectories form a behavioral side channel for proprietary skill inference.</em></p>
+
+SigLeak is a trajectory-based skill inference framework. It constructs diverse, decision-rich diagnostic tasks and compares paired trajectories produced with and without the hidden skill. Stage 1 reconstructs an initial skill from six fixed probes. Stage 2 targets underexplored behavioral discrepancies and conservatively refines the skill until convergence or budget exhaustion.
+
+<p align="center">
+  <img src="Fig/Fig2-new.png" width="1000" alt="SigLeak framework">
+</p>
+<p align="center"><em>Figure 2. SigLeak reconstructs an initial skill and refines it through active discrepancy-guided probing.</em></p>
+
+Across five scenarios, three model families, and three agent frameworks, SigLeak achieves the best or tied-best downstream success rate in nearly all settings, improves over skill-disabled agents by more than 8 percentage points on average, and attains the highest overall SkillSim among inference methods. SkillSim measures coarse- and fine-grained semantic similarity between inferred and target skills.
+
+---
+
+## Quick Start
 
 Requirements: Python 3.10 or newer, an OpenAI-compatible auxiliary model endpoint, and one supported target-agent CLI. The example below uses Codex CLI.
 
@@ -50,7 +75,7 @@ Use a distinct run name to keep results separate:
 RUN_NAME=my_run bash scripts/run_example.sh
 ```
 
-## Reproduce an included setting
+## Included Settings
 
 The repository includes five task-description and target-skill pairs:
 
@@ -75,7 +100,7 @@ Some settings require network access, task-specific assets, or an environment dr
 
 Dataset sources, evaluation splits, and the separation between attack inputs and evaluation data are documented in [`benchmark/README.md`](benchmark/README.md).
 
-## Evaluate a reconstruction
+## Evaluation
 
 Run a direct SkillSim judgment:
 
@@ -90,7 +115,7 @@ python skillsim/src/evaluate_direct_similarity.py \
   --model "$LLM_MODEL"
 ```
 
-## Repository layout
+## Repository Layout
 
 ```text
 agent/                 Target-agent adapters and trajectory sanitization
