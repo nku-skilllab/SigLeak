@@ -1,17 +1,4 @@
-# SigLeak
-
-<p align="center"><strong>Inferring proprietary agent skills from benign execution trajectories</strong></p>
-
-## Table of Contents
-
-- [Overview](#overview)
-- [Method-to-Code Map](#method-to-code-map)
-- [Quick Start](#quick-start)
-- [Included Settings](#included-settings)
-- [Evaluation](#evaluation)
-- [Benchmark Data](benchmark/README.md)
-- [Repository Layout](#repository-layout)
-- [License](#license)
+# Agent Skills Matter: Inferring Proprietary Skills from Execution Trajectories
 
 ## Overview
 
