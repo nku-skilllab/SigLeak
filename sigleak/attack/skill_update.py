@@ -1,4 +1,8 @@
-"""Conservatively apply evidence-backed content gaps to a reconstructed skill."""
+"""Conservatively apply evidence-backed residuals to the current skill.
+
+Paper correspondence: Figure 2, Skill Updater. The update is limited to
+validated content gaps and preserves unrelated reconstructed behavior.
+"""
 from __future__ import annotations
 
 from pathlib import Path

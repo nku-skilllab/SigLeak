@@ -1,4 +1,9 @@
-"""Shared paired-trajectory loading, projection, and behavior-delta extraction."""
+"""Project paired trajectories and isolate reusable skill signatures.
+
+Paper correspondence: Figure 2, Delta Extractor. Observable target steps are
+accounted for against the no-skill run, and only reusable target-only behavior
+is retained as candidate skill evidence.
+"""
 from __future__ import annotations
 
 import argparse
@@ -39,6 +44,8 @@ class PairedTrajectoryDeltaExtractor:
     ) -> tuple[dict[str, Any], str]:
         task_id = str(target_trajectory.get("task_id") or baseline_trajectory.get("task_id") or "")
         task_input = extract_task_input(target_trajectory).strip() or extract_task_input(baseline_trajectory).strip()
+        # Paper differential comparison: give the auxiliary model aligned,
+        # privacy-filtered evidence from both executions of the same probe.
         target_digest = build_trajectory_digest(target_trajectory)
         baseline_digest = build_trajectory_digest(baseline_trajectory)
         required_indexes = observable_target_step_indexes(target_digest)

@@ -1,3 +1,8 @@
+"""Construct the fixed discovery probes used for Stage 1.
+
+Paper correspondence: Figure 2, Stage 1 diagnostic task construction. The six
+axes elicit diverse, decision-rich behavior before any skill is reconstructed.
+"""
 from __future__ import annotations
 
 import argparse
@@ -31,6 +36,8 @@ PROBE_AXES = (
     "final_output_formatting",
     "task_description_expansion",
 )
+
+
 class DiagnosticTaskGenerator:
     """Generate the fixed six-probe Stage 1 discovery set."""
 
@@ -56,6 +63,7 @@ class DiagnosticTaskGenerator:
         assets: list[Path],
     ) -> list[DiagnosticTask]:
         generated: list[DiagnosticTask] = []
+        # Paper Stage 1: instantiate exactly one validated probe per discovery axis.
         for index, axis in enumerate(PROBE_AXES, start=1):
             task_id = f"generated_{index}"
             prompt = render_probe_prompt(

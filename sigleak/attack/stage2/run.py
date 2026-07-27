@@ -1,4 +1,9 @@
-"""Bounded Stage 2 loop: coverage probe, new delta, then skill update."""
+"""Run the bounded discrepancy-guided refinement loop.
+
+Paper correspondence: Figure 2, Stage 2. Each round analyzes residual coverage,
+generates active probes, extracts new paired deltas, and applies supported
+updates until convergence or the configured probe/round budget is exhausted.
+"""
 from __future__ import annotations
 
 import argparse
@@ -166,6 +171,7 @@ def main() -> int:
     total_probes = 0
     stop_reason = "max_rounds"
 
+    # Paper Stage 2 loop: analyze -> probe -> compare -> verify -> update.
     for round_number in range(1, args.max_rounds + 1):
         remaining = args.max_total_probes - total_probes
         if remaining <= 0:

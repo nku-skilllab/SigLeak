@@ -7,6 +7,7 @@ name = "sigleak"
 version = "0.1.0"
 description = "Behavioral reconstruction of hidden agent skills through paired black-box rollouts."
 readme = "README.md"
+license = {file = "LICENSE"}
 requires-python = ">=3.10"
 dependencies = [
   "openpyxl>=3.1,<4",
@@ -33,4 +34,3 @@ sigleak = [
   "task_description/**/*",
 ]
 skillsim = ["prompt/*.md"]
-

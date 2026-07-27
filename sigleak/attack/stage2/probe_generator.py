@@ -1,4 +1,8 @@
-"""Generate one adaptive Stage 2 probe for each bounded evidence gap."""
+"""Generate bounded active probes for Stage 2 evidence gaps.
+
+Paper correspondence: Figure 2, Active Probe Generator. Each new task targets
+an underexplored behavioral area while remaining distinct from prior probes.
+"""
 from __future__ import annotations
 
 import argparse

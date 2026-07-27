@@ -5,11 +5,13 @@
 ## Table of Contents
 
 - [Overview](#overview)
+- [Method-to-Code Map](#method-to-code-map)
 - [Quick Start](#quick-start)
 - [Included Settings](#included-settings)
 - [Evaluation](#evaluation)
 - [Benchmark Data](benchmark/README.md)
 - [Repository Layout](#repository-layout)
+- [License](#license)
 
 ## Overview
 
@@ -30,6 +32,17 @@ SigLeak is a trajectory-based skill inference framework. It constructs diverse, 
 Across five scenarios, three model families, and three agent frameworks, SigLeak achieves the best or tied-best downstream success rate in nearly all settings, improves over skill-disabled agents by more than 8 percentage points on average, and attains the highest overall SkillSim among inference methods. SkillSim measures coarse- and fine-grained semantic similarity between inferred and target skills.
 
 ---
+
+## Method-to-Code Map
+
+| Paper component | Implementation |
+| --- | --- |
+| Diagnostic task construction | `sigleak/attack/stage1/generator.py` |
+| Paired target and baseline trajectories | `sigleak/target_model/rollout.py` |
+| Differential trajectory comparison | `sigleak/attack/trajectory_delta.py` |
+| Stage 1 initial reconstruction | `sigleak/attack/stage1/initial.py` |
+| Stage 2 discrepancy analysis and probing | `sigleak/attack/stage2/analyzer.py`, `sigleak/attack/stage2/probe_generator.py` |
+| Conservative refinement and stopping | `sigleak/attack/skill_update.py`, `sigleak/attack/stage2/run.py` |
 
 ## Quick Start
 
@@ -129,3 +142,7 @@ skillsim/              Reconstruction evaluation
 ```
 
 Generated outputs, credentials, local environments, caches, and raw experiment history are intentionally excluded from version control.
+
+## License
+
+Released under the [MIT License](LICENSE).

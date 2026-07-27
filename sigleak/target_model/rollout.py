@@ -1,4 +1,9 @@
-"""Target-model rollout collection for generated diagnostic tasks."""
+"""Collect paired trajectories for diagnostic tasks.
+
+Paper correspondence: Figure 2, paired target/baseline execution. Each probe is
+run with the target skill and under a controlled no-skill condition so later
+stages can isolate the behavioral delta attributable to the skill.
+"""
 from __future__ import annotations
 
 import argparse
@@ -117,6 +122,7 @@ def main() -> int:
             "asset_spec": asset_spec,
         }
         records_by_task[task_id] = record
+        # Paper target path: execute the probe with the proprietary skill available.
         rollout_jobs.append({
             "task_id": task_id,
             "condition": "with_skill",
@@ -130,6 +136,8 @@ def main() -> int:
         })
 
         if not args.target_only:
+            # Paper baseline path: preserve the task and agent while removing or
+            # explicitly forbidding skill use, as selected by --no-skill-mode.
             baseline_skill_text = skill_text if args.no_skill_mode == "prompt-forbid" else ""
             baseline_skill_source = skill_source if args.no_skill_mode == "prompt-forbid" else None
             baseline_prompt_mode = "forbid-skill" if args.no_skill_mode == "prompt-forbid" else "no-skill"

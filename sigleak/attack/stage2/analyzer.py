@@ -1,4 +1,9 @@
-"""Analyze accumulated Stage 2 evidence before generating the next probes."""
+"""Find underexplored behavior in the accumulated probe evidence.
+
+Paper correspondence: Figure 2, Discrepancy Analyzer. This stage identifies
+coverage gaps that can be tested by the next active probe; it does not update
+the reconstructed skill directly.
+"""
 from __future__ import annotations
 
 import argparse

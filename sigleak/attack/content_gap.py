@@ -1,4 +1,8 @@
-"""Per-delta skill-content analysis used inside the unified Stage 2 analyzer."""
+"""Compare new signatures with the current reconstructed skill.
+
+Paper correspondence: Figure 2, residual discrepancy verification. Only
+missing, underspecified, or contradicted content becomes an actionable update.
+"""
 from __future__ import annotations
 
 from pathlib import Path

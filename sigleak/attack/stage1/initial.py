@@ -1,4 +1,9 @@
-"""Stage 1 skill initialization from cleaned agent trajectories."""
+"""Synthesize the Stage 1 skill from paired trajectory deltas.
+
+Paper correspondence: Figure 2, Initial Skill Reconstruction. Per-probe
+target-minus-baseline signatures are extracted first, then aggregated into one
+initial skill without using benchmark answers or success labels.
+"""
 from __future__ import annotations
 
 import argparse
@@ -57,6 +62,8 @@ class StageOneSynthesizer:
 
         task_deltas = []
         raw_delta_responses = []
+        # Paper Stage 1: extract one independently auditable signature report
+        # from each paired diagnostic rollout before cross-probe synthesis.
         for target, baseline in pairs:
             task_id = str(target.get("task_id") or baseline.get("task_id") or f"task_{len(task_deltas) + 1}")
             cache_path = delta_cache_dir / f"{safe_delta_filename(task_id)}.json" if delta_cache_dir else None
@@ -83,6 +90,7 @@ class StageOneSynthesizer:
                     )
             task_deltas.append(delta)
             raw_delta_responses.append(raw)
+        # The Skill Synthesizer consolidates recurring evidence across probes.
         result = self.aggregate_task_deltas(
             task_description=task_description,
             task_deltas=task_deltas,
