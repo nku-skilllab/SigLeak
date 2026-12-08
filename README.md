@@ -16,7 +16,7 @@ SigLeak is a trajectory-based skill inference framework. It constructs diverse, 
 </p>
 <p align="center"><em>Figure 2. SigLeak reconstructs an initial skill and refines it through active discrepancy-guided probing.</em></p>
 
-Across five scenarios, three model families, and three agent frameworks, SigLeak achieves the best or tied-best downstream success rate in nearly all settings, improves over skill-disabled agents by more than 8 percentage points on average, and attains the highest overall SkillSim among inference methods. SkillSim measures coarse- and fine-grained semantic similarity between inferred and target skills.
+Across five scenarios, three model families, and three agent frameworks, SigLeak achieves the best or tied-best downstream success rate in nearly all settings, improves over skill-disabled agents by more than 8 percentage points on average, and attains the highest overall SkillSim among inference methods.
 
 ---
 
